@@ -1,0 +1,284 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:09.03,0:00:12.03,Default,,0,0,0,,Begin the audition.
+Dialogue: 0,0:01:06.04,0:01:11.03,Default,,0,0,0,,Impressive.\NYou are all hired.
+Dialogue: 0,0:01:11.03,0:01:16.04,Default,,0,0,0,,Your objective is to retrieve\Nthe Omnitrix.
+Dialogue: 0,0:01:16.04,0:01:21.03,Default,,0,0,0,,The one who succeeds collects\Nthe reward.
+Dialogue: 0,0:01:21.03,0:01:25.02,Default,,0,0,0,,Do not disappoint me.
+Dialogue: 0,0:01:32.02,0:01:36.04,Default,,0,0,0,,♪
+Dialogue: 0,0:01:36.04,0:01:38.02,Default,,0,0,0,,♪ ( theme song plays ) ♪
+Dialogue: 0,0:01:38.03,0:01:41.04,Default,,0,0,0,,♪ It started when an alien\Ndevice did what it did ♪
+Dialogue: 0,0:01:41.04,0:01:45.03,Default,,0,0,0,,♪ And stuck itself upon his\Nwrist with secrets that it hid ♪
+Dialogue: 0,0:01:45.03,0:01:48.03,Default,,0,0,0,,♪ Now he's got superpowers\NHe's no ordinary kid ♪
+Dialogue: 0,0:01:48.03,0:01:52.03,Default,,0,0,0,,♪ He's Ben 10 ♪
+Dialogue: 0,0:01:52.03,0:01:56.02,Default,,0,0,0,,♪ So if you see him,\Nyou might be in for a big\Nsurprise ♪
+Dialogue: 0,0:01:56.02,0:01:59.03,Default,,0,0,0,,♪ He'll turn into an alien\Nbefore your very eyes ♪
+Dialogue: 0,0:01:59.03,0:02:01.02,Default,,0,0,0,,♪ He's slimy, freaky,\Nfast and strong ♪
+Dialogue: 0,0:02:01.02,0:02:02.03,Default,,0,0,0,,♪ He's every shape and size ♪
+Dialogue: 0,0:02:02.04,0:02:06.04,Default,,0,0,0,,♪ He's Ben 10 ♪
+Dialogue: 0,0:02:06.03,0:02:10.02,Default,,0,0,0,,♪ Armed with powers,\Nhe's on the case ♪
+Dialogue: 0,0:02:10.02,0:02:13.03,Default,,0,0,0,,♪ Fighting off evil\Nfrom Earth or space ♪
+Dialogue: 0,0:02:13.03,0:02:17.02,Default,,0,0,0,,♪ He'll never stop\N'til he makes them pay ♪
+Dialogue: 0,0:02:17.02,0:02:20.03,Default,,0,0,0,,♪ 'Cause he's the baddest kid\Nto ever save the day ♪
+Dialogue: 0,0:02:20.03,0:02:24.04,Default,,0,0,0,,♪ Ben 10 ♪
+Dialogue: 0,0:02:25.01,0:02:32.03,Default,,0,0,0,,♪♪
+Dialogue: 0,0:02:40.04,0:02:42.04,Default,,0,0,0,,- You ready?
+Dialogue: 0,0:02:59.02,0:03:00.04,Default,,0,0,0,,Oh, yeah.
+Dialogue: 0,0:03:01.02,0:03:03.02,Default,,0,0,0,,Remember to think out there,\NBen.
+Dialogue: 0,0:03:03.02,0:03:05.02,Default,,0,0,0,,Don't just try to muscle it.
+Dialogue: 0,0:03:05.02,0:03:07.02,Default,,0,0,0,,Might isn't always right.
+Dialogue: 0,0:03:07.02,0:03:10.02,Default,,0,0,0,,- I know.\NBut it's always fun.
+Dialogue: 0,0:03:28.03,0:03:30.04,Default,,0,0,0,,Aah!
+Dialogue: 0,0:03:36.02,0:03:39.03,Default,,0,0,0,,- Show-off.
+Dialogue: 0,0:03:39.03,0:03:42.02,Default,,0,0,0,,- Focus, Ben.\NThink!
+Dialogue: 0,0:03:42.02,0:03:44.02,Default,,0,0,0,,- Don't worry, Grandpa.
+Dialogue: 0,0:03:49.03,0:03:51.02,Default,,0,0,0,,- Aah!
+Dialogue: 0,0:03:55.04,0:03:59.02,Default,,0,0,0,,(groans)
+Dialogue: 0,0:03:59.02,0:04:00.04,Default,,0,0,0,,- Ha ha ha.
+Dialogue: 0,0:04:00.04,0:04:03.02,Default,,0,0,0,,Oops. My bad.
+Dialogue: 0,0:04:03.02,0:04:06.03,Default,,0,0,0,,- You rockhead, you almost\Nturned me into swiss cheese.
+Dialogue: 0,0:04:06.03,0:04:08.03,Default,,0,0,0,,- I said I was sorry.\NWhat else do you want?
+Dialogue: 0,0:04:08.03,0:04:10.03,Default,,0,0,0,,- What we want is for you
+Dialogue: 0,0:04:10.03,0:04:13.04,Default,,0,0,0,,to take that thing on your wrist\Nmore seriously, Ben.
+Dialogue: 0,0:04:13.04,0:04:15.02,Default,,0,0,0,,It's not a toy.
+Dialogue: 0,0:04:15.03,0:04:17.03,Default,,0,0,0,,You've got to think\Nwhen you use it.
+Dialogue: 0,0:04:17.03,0:04:19.05,Default,,0,0,0,,- I know, but come on!\NYou guys have seen the action.
+Dialogue: 0,0:04:20.02,0:04:22.03,Default,,0,0,0,,I'm the baddest Ben in town.
+Dialogue: 0,0:04:22.02,0:04:25.02,Default,,0,0,0,,I've kicked so much alien butt,\Nmy feet hurt.
+Dialogue: 0,0:04:25.03,0:04:27.04,Default,,0,0,0,,- Yeah, well, one of these\Ndays, you're gonna screw around
+Dialogue: 0,0:04:27.04,0:04:28.04,Default,,0,0,0,,and get your own butt kicked,
+Dialogue: 0,0:04:29.02,0:04:31.02,Default,,0,0,0,,And I hope I'm there to see it.
+Dialogue: 0,0:04:31.02,0:04:33.03,Default,,0,0,0,,- Dream on, geek face.
+Dialogue: 0,0:04:33.03,0:04:37.03,Default,,0,0,0,,- Uh-oh.\NThat doesn't sound good.
+Dialogue: 0,0:04:40.02,0:04:44.02,Default,,0,0,0,,- This is where the Omnitrix\Nwas last activated.
+Dialogue: 0,0:04:46.04,0:04:50.03,Default,,0,0,0,,( speaks foreign langauge )
+Dialogue: 0,0:04:50.04,0:04:52.03,Default,,0,0,0,,- You can say that again.
+Dialogue: 0,0:04:52.03,0:04:55.03,Default,,0,0,0,,A rock pile like this is\Nbetter off space dust.
+Dialogue: 0,0:05:06.04,0:05:09.02,Default,,0,0,0,,( speaks foreign language )
+Dialogue: 0,0:05:09.02,0:05:11.05,Default,,0,0,0,,- Whoa! Big talk\Nfrom a gear head.
+Dialogue: 0,0:05:12.02,0:05:14.02,Default,,0,0,0,,- Get in my way again,
+Dialogue: 0,0:05:14.02,0:05:16.02,Default,,0,0,0,,and I'll teach you how to say\N"dismantled."
+Dialogue: 0,0:05:19.03,0:05:21.04,Default,,0,0,0,,(speaks foreign language)
+Dialogue: 0,0:05:40.03,0:05:42.04,Default,,0,0,0,,- BEN: Huh. Looks like\Nnobody's home.
+Dialogue: 0,0:05:42.04,0:05:44.03,Default,,0,0,0,,- GWEN: Not for a while.
+Dialogue: 0,0:05:44.02,0:05:47.01,Default,,0,0,0,,My intellimap program says\Nthis is Slatterville.
+Dialogue: 0,0:05:47.02,0:05:50.02,Default,,0,0,0,,Incorporated in 1857\Nafter the discovery of silver.
+Dialogue: 0,0:05:50.02,0:05:52.04,Default,,0,0,0,,Went bust in the late fifties\Nwhen the mine ran out.
+Dialogue: 0,0:05:52.04,0:05:54.03,Default,,0,0,0,,- Why does everything out of\Nyour mouth
+Dialogue: 0,0:05:54.03,0:05:56.02,Default,,0,0,0,,sound like\Na book report?
+Dialogue: 0,0:05:56.03,0:05:58.03,Default,,0,0,0,,- Aha!
+Dialogue: 0,0:05:58.03,0:06:00.03,Default,,0,0,0,,I think I found the problem.
+Dialogue: 0,0:06:00.03,0:06:03.02,Default,,0,0,0,,Leaky fuel line.
+Dialogue: 0,0:06:03.02,0:06:04.04,Default,,0,0,0,,- Uh, lucky shot?
+Dialogue: 0,0:06:04.04,0:06:06.04,Default,,0,0,0,,- I should be able\Nto patch it up.
+Dialogue: 0,0:06:06.04,0:06:08.03,Default,,0,0,0,,- Sorry, Grandpa.
+Dialogue: 0,0:06:08.04,0:06:11.03,Default,,0,0,0,,Let me help.\NMaybe FourArms.
+Dialogue: 0,0:06:11.03,0:06:12.03,Default,,0,0,0,,No, wait. Upgrade.
+Dialogue: 0,0:06:12.03,0:06:14.04,Default,,0,0,0,,- I think you've done enough,\NBen.
+Dialogue: 0,0:06:14.04,0:06:16.04,Default,,0,0,0,,I'll handle this.
+Dialogue: 0,0:06:16.04,0:06:20.02,Default,,0,0,0,,- Ok. Guess I'll just\Ncheck this place out.
+Dialogue: 0,0:06:24.03,0:06:26.03,Default,,0,0,0,,- Maybe you should, uh...
+Dialogue: 0,0:06:26.03,0:06:29.01,Default,,0,0,0,,- Make sure he doesn't somehow\Nblow everything up?
+Dialogue: 0,0:06:29.02,0:06:31.02,Default,,0,0,0,,I'm on it.
+Dialogue: 0,0:06:34.02,0:06:36.04,Default,,0,0,0,,- Oh, talk about old school.
+Dialogue: 0,0:06:36.04,0:06:38.03,Default,,0,0,0,,Look at all this junk.
+Dialogue: 0,0:06:38.03,0:06:40.05,Default,,0,0,0,,- Ben? Ben!
+Dialogue: 0,0:06:56.03,0:06:58.03,Default,,0,0,0,,Calling all dweebs!
+Dialogue: 0,0:07:08.03,0:07:12.02,Default,,0,0,0,,- Uhh...\N- What's the matter, Gwen?
+Dialogue: 0,0:07:12.02,0:07:16.02,Default,,0,0,0,,You look like you've seen\Na Ghost...
+Dialogue: 0,0:07:16.03,0:07:17.04,Default,,0,0,0,,Freak.
+Dialogue: 0,0:07:17.04,0:07:19.04,Default,,0,0,0,,Ha ha ha.
+Dialogue: 0,0:07:19.04,0:07:22.04,Default,,0,0,0,,- Get over yourself, doofus.\NYou don't scare me.
+Dialogue: 0,0:07:23.02,0:07:27.03,Default,,0,0,0,,(earth rumbling)
+Dialogue: 0,0:07:34.02,0:07:35.04,Default,,0,0,0,,But he does!
+Dialogue: 0,0:07:35.03,0:07:37.02,Default,,0,0,0,,Aah!
+Dialogue: 0,0:07:43.04,0:07:45.02,Default,,0,0,0,,(Gwen yelps)
+Dialogue: 0,0:07:45.02,0:07:47.02,Default,,0,0,0,,- No problem.
+Dialogue: 0,0:07:47.02,0:07:50.02,Default,,0,0,0,,I'll handle this guy.
+Dialogue: 0,0:07:50.02,0:07:52.02,Default,,0,0,0,,Oh, man.
+Dialogue: 0,0:07:52.02,0:07:55.02,Default,,0,0,0,,You put the "ug" in ugly.
+Dialogue: 0,0:07:55.02,0:07:56.04,Default,,0,0,0,,- Hand over the Omnitrix,
+Dialogue: 0,0:07:56.04,0:07:59.01,Default,,0,0,0,,and I promise you won't\Nsuffer...
+Dialogue: 0,0:07:59.02,0:08:00.03,Default,,0,0,0,,much.
+Dialogue: 0,0:08:00.03,0:08:04.03,Default,,0,0,0,,- Dream on, Claw Boy.
+Dialogue: 0,0:08:04.03,0:08:06.03,Default,,0,0,0,,What's he talking about?
+Dialogue: 0,0:08:06.04,0:08:09.02,Default,,0,0,0,,- Duh. Why else would\Nsome alien track you down?
+Dialogue: 0,0:08:09.02,0:08:11.03,Default,,0,0,0,,It wants the watch, Einstein.
+Dialogue: 0,0:08:11.03,0:08:15.04,Default,,0,0,0,,- You don't have to get snotty\Nabout it, miss know-it-all.
+Dialogue: 0,0:08:15.04,0:08:20.03,Default,,0,0,0,,Sorry, crabby, the watch and I\Nare kind of attached.
+Dialogue: 0,0:08:20.04,0:08:23.04,Default,,0,0,0,,- Not for long.
+Dialogue: 0,0:08:23.04,0:08:29.02,Default,,0,0,0,,- You have no idea who\Nyou're messing with.
+Dialogue: 0,0:08:29.02,0:08:32.03,Default,,0,0,0,,- I was just about to say\Nthe same thing.
+Dialogue: 0,0:08:32.03,0:08:36.02,Default,,0,0,0,,- Oh, yeah?\NDo you know this one?
+Dialogue: 0,0:08:36.02,0:08:40.02,Default,,0,0,0,,Now you see me,\Nnow you don't.
+Dialogue: 0,0:08:40.02,0:08:41.04,Default,,0,0,0,,- Heh heh heh.
+Dialogue: 0,0:08:53.04,0:08:57.04,Default,,0,0,0,,- You're as arrogant\Nas you are dimwitted.
+Dialogue: 0,0:09:01.01,0:09:02.04,Default,,0,0,0,,- Blech!
+Dialogue: 0,0:09:02.04,0:09:04.02,Default,,0,0,0,,What happened?
+Dialogue: 0,0:09:04.03,0:09:07.02,Default,,0,0,0,,- Your protoplasm is\Nnow solidified,
+Dialogue: 0,0:09:07.02,0:09:12.02,Default,,0,0,0,,making it easier\Nto do this!
+Dialogue: 0,0:09:22.02,0:09:25.04,Default,,0,0,0,,- Oh, man.\NWho is this guy?
+Dialogue: 0,0:09:25.04,0:09:27.04,Default,,0,0,0,,- Remember when I said I wanted\Nto be there
+Dialogue: 0,0:09:27.04,0:09:29.04,Default,,0,0,0,,when you finally got\Nyour butt kicked?
+Dialogue: 0,0:09:29.03,0:09:31.03,Default,,0,0,0,,I take it way back.
+Dialogue: 0,0:09:35.04,0:09:38.03,Default,,0,0,0,,You're the super guy.\NDo something!
+Dialogue: 0,0:09:40.02,0:09:44.03,Default,,0,0,0,,- You better keep your claws\Nto yourself.
+Dialogue: 0,0:09:52.02,0:09:55.02,Default,,0,0,0,,- Hardly worth the hunt.
+Dialogue: 0,0:09:58.03,0:10:01.03,Default,,0,0,0,,- Ben, give him a lift!
+Dialogue: 0,0:10:11.02,0:10:12.03,Default,,0,0,0,,Ben, are you ok?
+Dialogue: 0,0:10:12.03,0:10:15.02,Default,,0,0,0,,- Oh, man. That was\Neven weirder than when
+Dialogue: 0,0:10:15.02,0:10:16.04,Default,,0,0,0,,I normally go Ghostfreak.
+Dialogue: 0,0:10:16.04,0:10:18.03,Default,,0,0,0,,- Come on.\NLet's get out of here before
+Dialogue: 0,0:10:18.03,0:10:20.03,Default,,0,0,0,,Crabcake wakes up.
+Dialogue: 0,0:10:24.02,0:10:26.03,Default,,0,0,0,,- What happened?\N- You know, the usual.
+Dialogue: 0,0:10:26.02,0:10:27.04,Default,,0,0,0,,Some jumbo-sized crustacean
+Dialogue: 0,0:10:27.04,0:10:30.02,Default,,0,0,0,,burst out of the ground\Nand attacked Ben.
+Dialogue: 0,0:10:30.02,0:10:31.03,Default,,0,0,0,,It said it wanted the watch,
+Dialogue: 0,0:10:31.03,0:10:34.02,Default,,0,0,0,,Only it kept calling\Nit the Omnitrix.
+Dialogue: 0,0:10:34.02,0:10:35.03,Default,,0,0,0,,- Just let me go Four Arms,
+Dialogue: 0,0:10:35.04,0:10:38.02,Default,,0,0,0,,and I'll turn him\Ninto a seafood Special.
+Dialogue: 0,0:10:38.02,0:10:40.02,Default,,0,0,0,,- No time.\NRepairs are done.
+Dialogue: 0,0:10:40.02,0:10:41.03,Default,,0,0,0,,We're out of here.
+Dialogue: 0,0:10:41.03,0:10:43.03,Default,,0,0,0,,- But, Grandpa.
+Dialogue: 0,0:10:47.02,0:10:49.02,Default,,0,0,0,,- No sign of crab guy yet.
+Dialogue: 0,0:10:49.03,0:10:52.02,Default,,0,0,0,,- Well, he better not show up\Nif he knows what's good for him.
+Dialogue: 0,0:10:52.02,0:10:54.03,Default,,0,0,0,,(loud thud, whirring)
+Dialogue: 0,0:10:54.03,0:10:57.03,Default,,0,0,0,,- I think we just picked\Nup a hitchhiker!
+Dialogue: 0,0:10:59.03,0:11:01.05,Default,,0,0,0,,- Aah!\NWho's that?
+Dialogue: 0,0:11:02.01,0:11:04.02,Default,,0,0,0,,- Beats me!
+Dialogue: 0,0:11:07.04,0:11:10.03,Default,,0,0,0,,(engine revs)
+Dialogue: 0,0:11:24.03,0:11:27.02,Default,,0,0,0,,- In there.
+Dialogue: 0,0:11:36.03,0:11:38.02,Default,,0,0,0,,- Remember me?
+Dialogue: 0,0:11:49.03,0:11:53.02,Default,,0,0,0,,- Whew. The coast is clear.
+Dialogue: 0,0:11:56.04,0:11:59.03,Default,,0,0,0,,- Don't you get tired of being\Nwrong all the time?
+Dialogue: 0,0:11:59.03,0:12:02.05,Default,,0,0,0,,- The Omnitrix.\NGive it to me!
+Dialogue: 0,0:12:12.04,0:12:15.04,Default,,0,0,0,,- Come on.\NDo something. Anything!
+Dialogue: 0,0:12:26.03,0:12:29.03,Default,,0,0,0,,- (gasps) Now what?
+Dialogue: 0,0:12:32.02,0:12:34.03,Default,,0,0,0,,- We take a ride.
+Dialogue: 0,0:12:47.03,0:12:51.02,Default,,0,0,0,,- What a pathetic\Nexcuse for prey.
+Dialogue: 0,0:13:00.04,0:13:03.02,Default,,0,0,0,,- We got company closing\Nin fast!
+Dialogue: 0,0:13:03.02,0:13:05.04,Default,,0,0,0,,- We need a plan.
+Dialogue: 0,0:13:06.01,0:13:10.02,Default,,0,0,0,,- Yes! Who needs a plan\Nwhen you have the watch?
+Dialogue: 0,0:13:10.02,0:13:13.02,Default,,0,0,0,,I'll take care of this.
+Dialogue: 0,0:13:13.02,0:13:15.04,Default,,0,0,0,,- No, Ben.\NThat's just what it wants.
+Dialogue: 0,0:13:22.03,0:13:25.04,Default,,0,0,0,,Ben!
+Dialogue: 0,0:13:32.04,0:13:34.03,Default,,0,0,0,,Ben, come on!
+Dialogue: 0,0:13:34.03,0:13:36.01,Default,,0,0,0,,- I'll catch up.
+Dialogue: 0,0:13:36.02,0:13:39.03,Default,,0,0,0,,First I've got to put some dents\Nin this walking soda machine.
+Dialogue: 0,0:13:56.04,0:14:00.03,Default,,0,0,0,,- Back off.\NThat reward's mine.
+Dialogue: 0,0:14:00.02,0:14:02.02,Default,,0,0,0,,(speaks foreign language)
+Dialogue: 0,0:14:02.03,0:14:04.04,Default,,0,0,0,,- Well, you don't have\Nto get personal.
+Dialogue: 0,0:14:24.03,0:14:28.02,Default,,0,0,0,,- Uhh!
+Dialogue: 0,0:14:28.02,0:14:30.02,Default,,0,0,0,,- Billions of beings\Non this planet,
+Dialogue: 0,0:14:30.02,0:14:32.02,Default,,0,0,0,,and the Omnitrix\Nwinds up on the wrist
+Dialogue: 0,0:14:32.02,0:14:33.04,Default,,0,0,0,,of a foolhardy youth.
+Dialogue: 0,0:14:33.04,0:14:35.03,Default,,0,0,0,,- Well, like I told\Nyour buddies,
+Dialogue: 0,0:14:35.03,0:14:37.02,Default,,0,0,0,,this thing doesn't come off.
+Dialogue: 0,0:14:37.03,0:14:39.04,Default,,0,0,0,,I've tried.\N- Of course it doesn't.
+Dialogue: 0,0:14:39.04,0:14:42.02,Default,,0,0,0,,Its power utilizes alien DNA,
+Dialogue: 0,0:14:42.02,0:14:44.03,Default,,0,0,0,,which binds to the host's\Nown genetic structure.
+Dialogue: 0,0:14:44.03,0:14:48.04,Default,,0,0,0,,It cannot simply be removed\Nlike taking off a hat.
+Dialogue: 0,0:14:48.04,0:14:49.04,Default,,0,0,0,,- Uhh!
+Dialogue: 0,0:14:50.02,0:14:53.03,Default,,0,0,0,,- Your choice of warriors is\Nbased solely on brute strength
+Dialogue: 0,0:14:53.03,0:14:56.02,Default,,0,0,0,,without regard\Nfor any strategy.
+Dialogue: 0,0:14:56.02,0:14:58.04,Default,,0,0,0,,Do you ever pause to consider\Nyour actions at all?
+Dialogue: 0,0:14:58.04,0:15:02.02,Default,,0,0,0,,- Hey, I kick more\Nthan my share of alien butt.
+Dialogue: 0,0:15:02.02,0:15:04.02,Default,,0,0,0,,- Such as your recent success
+Dialogue: 0,0:15:04.02,0:15:06.02,Default,,0,0,0,,in the mine shaft\Nwith the bounty hunters.
+Dialogue: 0,0:15:06.02,0:15:08.02,Default,,0,0,0,,- It was two against one.
+Dialogue: 0,0:15:08.03,0:15:11.04,Default,,0,0,0,,- You were moments away\Nfrom losing your life
+Dialogue: 0,0:15:11.04,0:15:13.04,Default,,0,0,0,,and the Omnitrix.
+Dialogue: 0,0:15:13.04,0:15:16.02,Default,,0,0,0,,Victory should have been swift\Nand effortless.
+Dialogue: 0,0:15:16.03,0:15:20.02,Default,,0,0,0,,- Uhh!
+Dialogue: 0,0:15:20.02,0:15:22.04,Default,,0,0,0,,- The Omnitrix is not some toy\Nfor your amusement.
+Dialogue: 0,0:15:22.04,0:15:25.04,Default,,0,0,0,,It's the most powerful weapon\Nin the galaxy.
+Dialogue: 0,0:15:25.04,0:15:30.02,Default,,0,0,0,,The key to an epic battle\Nbetween good and evil.
+Dialogue: 0,0:15:30.02,0:15:31.04,Default,,0,0,0,,- Then whose side are you on?
+Dialogue: 0,0:15:31.04,0:15:34.01,Default,,0,0,0,,- You're still alive,\Naren't you?
+Dialogue: 0,0:15:34.02,0:15:35.04,Default,,0,0,0,,- You're a good guy?
+Dialogue: 0,0:15:35.04,0:15:38.04,Default,,0,0,0,,- My mission is to retrieve\Nthe Omnitrix at all costs.
+Dialogue: 0,0:15:38.04,0:15:41.01,Default,,0,0,0,,Since it is attached to you,
+Dialogue: 0,0:15:41.02,0:15:43.04,Default,,0,0,0,,I will bring you back\Nfor its removal.
+Dialogue: 0,0:15:43.04,0:15:46.04,Default,,0,0,0,,- Oh, no.\NI'm not going anywhere.
+Dialogue: 0,0:15:46.03,0:15:48.03,Default,,0,0,0,,- It's not your choice.
+Dialogue: 0,0:15:48.03,0:15:51.03,Default,,0,0,0,,- It is now. Uhh!
+Dialogue: 0,0:15:55.03,0:15:57.04,Default,,0,0,0,,- It's disturbing how\Nlittle you know
+Dialogue: 0,0:15:57.04,0:16:00.03,Default,,0,0,0,,of this alien's strengths\Nor weaknesses.
+Dialogue: 0,0:16:00.03,0:16:03.02,Default,,0,0,0,,You barely scratched the surface\Nof its potential.
+Dialogue: 0,0:16:03.02,0:16:08.04,Default,,0,0,0,,- Yeah? So what makes you\Nsuch an expert?
+Dialogue: 0,0:16:08.04,0:16:11.03,Default,,0,0,0,,You're...me.
+Dialogue: 0,0:16:11.03,0:16:13.04,Default,,0,0,0,,- Wrong.\NI am a noble warrior.
+Dialogue: 0,0:16:13.04,0:16:17.04,Default,,0,0,0,,You are an impulsive annoyance.
+Dialogue: 0,0:16:19.02,0:16:21.05,Default,,0,0,0,,We have wasted enough time.
+Dialogue: 0,0:16:22.02,0:16:24.04,Default,,0,0,0,,- Hey! Let me down!
+Dialogue: 0,0:16:27.04,0:16:30.02,Default,,0,0,0,,- Looking for this?
+Dialogue: 0,0:16:30.02,0:16:33.03,Default,,0,0,0,,You're not getting off this\Nplanet with the Omnitrix,
+Dialogue: 0,0:16:33.03,0:16:36.02,Default,,0,0,0,,and just to be sure...
+Dialogue: 0,0:16:36.02,0:16:39.02,Default,,0,0,0,,- Hands off.\N- Let me go!
+Dialogue: 0,0:16:39.02,0:16:42.02,Default,,0,0,0,,- See, we've decided to work\Ntogether
+Dialogue: 0,0:16:42.02,0:16:44.01,Default,,0,0,0,,and split the reward...
+Dialogue: 0,0:16:44.02,0:16:46.04,Default,,0,0,0,,And you in half.
+Dialogue: 0,0:17:19.02,0:17:21.02,Default,,0,0,0,,(speaking foreign language)
+Dialogue: 0,0:17:21.02,0:17:23.02,Default,,0,0,0,,- Don't blow a gasket,\Nmetal mouth.
+Dialogue: 0,0:17:23.02,0:17:25.04,Default,,0,0,0,,I know what I'm doing.
+Dialogue: 0,0:17:25.04,0:17:28.03,Default,,0,0,0,,- What are we waiting for?\NWe've got to save them.
+Dialogue: 0,0:17:28.04,0:17:30.04,Default,,0,0,0,,- Don't be foolish.
+Dialogue: 0,0:17:30.04,0:17:34.03,Default,,0,0,0,,Keeping the Omnitrix secure\Nis the only priority here.
+Dialogue: 0,0:17:34.04,0:17:37.03,Default,,0,0,0,,- Not to me.\NThat's my family.
+Dialogue: 0,0:17:37.02,0:17:39.02,Default,,0,0,0,,- You cannot save them.
+Dialogue: 0,0:17:39.02,0:17:41.04,Default,,0,0,0,,You would soon be overpowered\Nand captured.
+Dialogue: 0,0:17:41.04,0:17:44.03,Default,,0,0,0,,The obvious choice is for me\Nto retrieve my hoverboard
+Dialogue: 0,0:17:44.03,0:17:46.04,Default,,0,0,0,,so that we may leave\Nthe planet.
+Dialogue: 0,0:17:46.04,0:17:48.04,Default,,0,0,0,,- But--\N- Stay here.
+Dialogue: 0,0:18:39.03,0:18:43.02,Default,,0,0,0,,- All right. Hero time.
+Dialogue: 0,0:18:57.02,0:18:59.05,Default,,0,0,0,,- Remember to think out there,\NBen.
+Dialogue: 0,0:19:00.01,0:19:02.02,Default,,0,0,0,,Don't just try to muscle it.
+Dialogue: 0,0:19:02.03,0:19:04.03,Default,,0,0,0,,Might isn't always right.
+Dialogue: 0,0:19:04.03,0:19:08.02,Default,,0,0,0,,- Your choice of warriors is\Nbased solely on brute strength
+Dialogue: 0,0:19:08.02,0:19:10.02,Default,,0,0,0,,without regard\Nfor any strategy.
+Dialogue: 0,0:19:10.02,0:19:14.03,Default,,0,0,0,,Do you ever pause to consider\Nyour actions at all?
+Dialogue: 0,0:19:33.02,0:19:37.04,Default,,0,0,0,,- Get off me, you tiny,\Nlittle...
+Dialogue: 0,0:19:39.02,0:19:43.04,Default,,0,0,0,,- There should be a nerve\Ncluster in here somewhere.
+Dialogue: 0,0:19:47.02,0:19:48.04,Default,,0,0,0,,- Aah!
+Dialogue: 0,0:19:48.04,0:19:49.05,Default,,0,0,0,,Oh!
+Dialogue: 0,0:19:49.04,0:19:52.02,Default,,0,0,0,,Aah!
+Dialogue: 0,0:19:56.03,0:19:59.02,Default,,0,0,0,,- One down.
+Dialogue: 0,0:20:13.04,0:20:16.03,Default,,0,0,0,,- Ben, run!
+Dialogue: 0,0:20:16.04,0:20:19.02,Default,,0,0,0,,Aah!
+Dialogue: 0,0:20:21.04,0:20:26.02,Default,,0,0,0,,- No!
+Dialogue: 0,0:20:26.02,0:20:28.03,Default,,0,0,0,,- Guess who.
+Dialogue: 0,0:20:28.04,0:20:30.05,Default,,0,0,0,,- I told you to stay\Nout of my way.
+Dialogue: 0,0:20:30.04,0:20:34.03,Default,,0,0,0,,- Wonder what would happen\Nif I did this!
+Dialogue: 0,0:20:50.04,0:20:53.03,Default,,0,0,0,,- I hate this planet.
+Dialogue: 0,0:20:56.02,0:20:58.03,Default,,0,0,0,,- Only one way to beat\Nthe desert heat,
+Dialogue: 0,0:20:58.03,0:21:00.01,Default,,0,0,0,,don't you think?
+Dialogue: 0,0:21:00.02,0:21:04.03,Default,,0,0,0,,- Pretty smart...\Nfor a human.
+Dialogue: 0,0:21:14.02,0:21:17.02,Default,,0,0,0,,I'll return as soon\Nas I am able.
+Dialogue: 0,0:21:17.02,0:21:18.04,Default,,0,0,0,,- What about this?
+Dialogue: 0,0:21:18.04,0:21:21.02,Default,,0,0,0,,- It's in good hands until then.
+Dialogue: 0,0:21:21.03,0:21:23.04,Default,,0,0,0,,This may be of some use\Nin the meantime.
+Dialogue: 0,0:21:23.03,0:21:26.02,Default,,0,0,0,,- Oh, man! Are you serious?
+Dialogue: 0,0:21:26.03,0:21:30.02,Default,,0,0,0,,Hold on. You said you needed\Nthis to get off the planet.
+Dialogue: 0,0:21:30.02,0:21:32.02,Default,,0,0,0,,- Selective disinformation.
+Dialogue: 0,0:21:32.02,0:21:35.04,Default,,0,0,0,,- Huh?\N- He lied.
+Dialogue: 0,0:21:43.03,0:21:45.04,Default,,0,0,0,,How come you get all the cool\Nalien stuff?
+Dialogue: 0,0:21:45.04,0:21:48.01,Default,,0,0,0,,- Fits my style.
+Dialogue: 0,0:21:48.02,0:21:51.02,Default,,0,0,0,,- Right. I have something\Nfor you, too.
+Dialogue: 0,0:21:51.02,0:21:53.03,Default,,0,0,0,,- Uhh! Hey!\NWhat'd you do that for?
+Dialogue: 0,0:21:53.03,0:21:56.04,Default,,0,0,0,,- Wouldn't want that big head\Nof yours to get sunburned.
+Dialogue: 0,0:22:04.04,0:22:07.01,Default,,0,0,0,,- Betrayed.
+Dialogue: 0,0:22:07.02,0:22:11.02,Default,,0,0,0,,- Sensors indicate the Omnitrix\Nis not with the mercenaries.
+Dialogue: 0,0:22:11.02,0:22:14.02,Default,,0,0,0,,- It would appear the creature\Nwho possesses the Omnitrix
+Dialogue: 0,0:22:14.02,0:22:19.02,Default,,0,0,0,,is as clever\Nas it is fierce.
+Dialogue: 0,0:22:19.02,0:22:23.03,Default,,0,0,0,,But I shall\Nnot be denied.
